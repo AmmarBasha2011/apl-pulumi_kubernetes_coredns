@@ -1,0 +1,20 @@
+{
+  "name": "pulumi_kubernetes_coredns",
+  "package": "pulumi-kubernetes-coredns",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_kubernetes_coredns للغة APL",
+  "description": "مكتبة pulumi_kubernetes_coredns للغة APL. كلمات عربية للغة APL تلف حزمة pulumi_kubernetes_coredns.",
+  "entry": "pulumi_kubernetes_coredns_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-kubernetes-coredns"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_kubernetes_coredns"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_kubernetes_coredns"
+}
